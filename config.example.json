@@ -1,0 +1,22 @@
+{
+  "pasta_folhas": "dados/folhas",
+  "planilha_entrada": "dados/vendas.xlsx",
+  "planilha_saida": "saida/validado.xlsx",
+  "tolerancia_total": "5.00",
+  "tolerancia_base": "1.50",
+  "incluir_feriados_dsr": true,
+  "feriados_fixos": [[1, 1], [4, 21], [5, 1], [9, 7], [10, 12], [11, 2], [11, 15], [11, 20], [12, 25]],
+  "feriados_moveis": ["2026-04-03", "2026-06-04"],
+  "rubricas": {
+    "comissao": ["0770"],
+    "complemento_comissao": ["0780"],
+    "dsr": ["1220"],
+    "premio": ["0022"]
+  },
+  "lojas_por_regional": {
+    "REGIAO_A": ["LOJA-01"],
+    "REGIAO_B": ["LOJA-02", "LOJA-03"]
+  },
+  "cargos_com_piso": ["CONSULTOR"],
+  "sal_hash_documento": "troque-por-um-sal-local"
+}

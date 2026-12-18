@@ -1,0 +1,15 @@
+# Dados reais de folha NUNCA entram no repositório
+dados/
+saida/
+config.json
+*.pdf
+*.zip
+*.rar
+*folha*.xlsx
+*comissao*.xlsx
+!exemplos_saida/*.xlsx
+
+__pycache__/
+*.pyc
+.venv/
+.env
