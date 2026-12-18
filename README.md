@@ -126,4 +126,4 @@ PYTHONPATH=src python -m validacao_folha.cli --config config.json
 Bruna Flor — [LinkedIn](https://www.linkedin.com/in/bruna-flor) ·
 [GitHub](https://github.com/brunaflor-analytics)
 
-Licença MIT (aguardando aprovação final da autora para este repositório).
+Licença MIT (ver `LICENSE`).
