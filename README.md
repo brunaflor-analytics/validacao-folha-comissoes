@@ -54,7 +54,8 @@ sistemático de pagamento — invisível nos totais, evidente na conciliação.
 
 Em 2026, a validação encontrou um **gap de impacto de seis dígitos em
 comissões pagas a mais**, que vinha se repetindo mês a mês. Nenhum dado real desse caso está neste
-repositório; o número acima é o resultado agregado divulgado pela autora.
+repositório; o resultado acima é apenas o agregado que eu divulgo
+publicamente.
 
 ## Arquitetura
 
