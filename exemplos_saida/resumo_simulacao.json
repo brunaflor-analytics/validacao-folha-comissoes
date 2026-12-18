@@ -1,0 +1,30 @@
+{
+  "aviso": "SIMULAÇÃO COM DADOS 100% FICTÍCIOS — nenhum dado real de folha, pessoa ou empresa.",
+  "registros": 12,
+  "registros_validados": 12,
+  "registros_conformes": 6,
+  "taxa_conformidade": 0.5,
+  "divergencias": 6,
+  "impacto_pago_a_maior_ficticio": "3754.00",
+  "impacto_pago_a_menor_ficticio": "-518.40",
+  "saldo_liquido_ficticio": "3235.60",
+  "por_tipo": {
+    "Pago a maior (regra/comissão)": {
+      "qtd": 3,
+      "diferenca": "1314.00"
+    },
+    "Pago a menor (regra/comissão)": {
+      "qtd": 1,
+      "diferenca": "-518.40"
+    },
+    "Prêmio possivelmente duplicado (comissão já inclui o bônus + rubrica de prêmio)": {
+      "qtd": 1,
+      "diferenca": "1360.00"
+    },
+    "Sem venda no período, mas houve pagamento na folha": {
+      "qtd": 1,
+      "diferenca": "1080.00"
+    }
+  },
+  "tempo_segundos": 0.022
+}

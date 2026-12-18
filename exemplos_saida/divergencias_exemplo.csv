@@ -1,0 +1,8 @@
+aviso,"SIMULAÇÃO COM DADOS 100% FICTÍCIOS — nenhum dado real de folha, pessoa ou empresa."
+mes,regional,loja,colaborador_ficticio,calculado,pago,diferenca,motivo
+2026-02,REGIAO_A,LOJA-01,Colaboradora Exemplo Sete,5263.70,6623.70,1360.00,Prêmio possivelmente duplicado (comissão já inclui o bônus + rubrica de prêmio)
+2026-02,REGIAO_B,LOJA-03,Colaborador Exemplo Oito,0.00,1080.00,1080.00,"Sem venda no período, mas houve pagamento na folha"
+2026-02,REGIAO_B,LOJA-02,Colaborador Exemplo Seis,3786.67,3268.27,-518.40,Pago a menor (regra/comissão)
+2026-02,REGIAO_A,LOJA-01,Colaboradora Exemplo Tres,3774.81,4278.81,504.00,Pago a maior (regra/comissão)
+2026-02,REGIAO_B,LOJA-02,Colaborador Exemplo Quatro,3466.67,3887.87,421.20,Pago a maior (regra/comissão)
+2026-02,REGIAO_B,LOJA-02,Colaboradora Exemplo Cinco,2480.00,2868.80,388.80,Pago a maior (regra/comissão)
